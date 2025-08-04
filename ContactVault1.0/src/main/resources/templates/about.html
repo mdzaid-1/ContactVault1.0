@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  th:replace="~{base :: parent(~{::#content},~{::title},~{::script})}"
+>
+  <head>
+    <title>About Page</title>
+  </head>
+  <body>
+    <div id="content">
+      <section id="about" class="py-20 bg-gray-100 dark:bg-gray-900 animate__animated animate__fadeInUp container mx-auto flex flex-col items-center justify-center text-center min-h-[60vh]">
+  <h2 class="text-3xl font-bold mb-4 text-center my-4 dark:text-white">Contact Vault</h2>
+
+  <p class="text-lg text-gray-700 mb-6 dark:text-white">
+    <strong>Contact Vault</strong> is a full-stack web application that empowers users to securely store, manage, and access their personal or professional contacts with ease. Designed with a clean user interface and efficient functionality, it helps eliminate clutter and makes contact management seamless and reliable.
+  </p>
+
+  <p class="text-lg text-gray-700 mb-6 dark:text-white">
+    Whether you're a student, professional, or business owner, Contact Vault ensures all your important contact details are well-organized and accessible anytime, anywhere.
+  </p>
+
+  <h3 class="text-2xl font-semibold mb-2 mt-6 dark:text-white">🚀 Key Features</h3>
+  <ul class="list-disc list-inside text-gray-700 space-y-2 mb-6 dark:text-white">
+    <li>📇 Add, edit, and delete contacts with ease</li>
+    <li>🔍 Real-time search and filtering</li>
+    <li>🔐 Secure authentication with encrypted data handling</li>
+    <li>📱 Mobile-friendly, responsive interface</li>
+    <li>🧠 Intuitive design with user-centric workflows</li>
+  </ul>
+
+  <h3 class="text-2xl font-semibold mb-2 mt-6 dark:text-white">⚙️ Tech Stack</h3>
+  <ul class="list-disc list-inside text-gray-700 space-y-2 dark:text-white">
+    <li><strong>Frontend:</strong> HTML, Javascript, Tailwind CSS</li>
+    <li><strong>Backend:</strong> Spring Boot, RESTful APIs, Thymeleaf</li>
+    <li><strong>Database:</strong> MySQL with JPA/Hibernate</li>
+    <li><strong>Authentication:</strong> Spring Security with OAuth2 support</li>
+  </ul>
+
+  <p class="text-lg text-gray-700 my-6 dark:text-white">
+    <strong>Contact Vault</strong> reflects modern development practices, emphasizing performance, user experience, and security — making it a practical tool and a showcase of full-stack engineering skills.
+  </p>
+</section>
+    </div>
+    <script>
+      console.log("about page");
+    </script>
+    <script>
+      console.log("second about page script");
+    </script>
+  </body>
+</html>
